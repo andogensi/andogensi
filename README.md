@@ -5,7 +5,7 @@ My passion lies in understanding software internals at the binary level and buil
 （ソフトウェアの深層理解と、低レイヤー技術を用いた高パフォーマンスなアプリケーションをしています）
 
 情報学部所属。
-**C++ / DirectX / CUDA** を用いたコアシステムの開発を中心に、バイナリ解析技術からGUI/Webアプリケーションまで、"仕組み"を理解して"動くもの"を作り上げる実践的な開発を行っています。
+**C++ / DirectX / CUDA** を用いたコアシステムの開発を中心に、バイナリ解析技術からGUI/Webアプリケーションもやってます
 
 <p align="left">
   <a href="https://github.com/andogensi">
