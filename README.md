@@ -21,7 +21,7 @@ I work on contract-based software engineering projects alongside my university s
 
 ## Selected Engineering Projects
 
-Most of my substantial personal development takes place in private repositories. The projects below describe the engineering work at a high level; their source code is not publicly available.
+Most of my substantial personal development takes place in private repositories. The projects below describe that work at a high level, with selected implementations and benchmarks made public where appropriate.
 
 ### SpicaLM — Japanese Language Model
 
@@ -33,6 +33,15 @@ An experimental Japanese-focused language model and a custom training and infere
 - CPU and GPU execution, including custom CUDA kernels and GPU-accelerated matrix operations.
 - Pre-training, supervised fine-tuning, checkpointing and inference.
 - Experiments in training stability, generation quality and computational efficiency.
+
+**[SpicaLM-Portfolio](https://github.com/andogensi/SpicaLM-Portfolio)** — Selected implementations from SpicaLM, with reproducible benchmarks and correctness tests using synthetic data. The full model and training pipeline remain private.
+
+| Optimization | Benchmark result |
+| :--- | :--- |
+| Blocked attention with cuBLAS | 5.996 ms → 0.785 ms (~7.6× speedup), RTX 4050 Laptop GPU, FP32, batch 8, 4 heads, sequence length 512, head dimension 128. |
+| Parallel incremental BPE | 55.850 ms → 26.384 ms (~2.1× speedup), Core Ultra 7 155H, 1 vs. 4 threads. |
+
+The portfolio also includes cross-platform memory-mapped dataset access. See the [repository](https://github.com/andogensi/SpicaLM-Portfolio) for benchmark methodology, validation and implementation details.
 
 ### Graphics & Runtime Engineering
 
@@ -76,10 +85,11 @@ A Windows desktop launcher project exploring application integration, configurat
 
 ## Public Projects
 
-A selection of smaller libraries, educational projects and utilities with publicly accessible source code.
+Selected implementations from my private projects, along with public libraries, educational projects and utilities.
 
 | Project | Description |
 | :--- | :--- |
+| [SpicaLM-Portfolio](https://github.com/andogensi/SpicaLM-Portfolio) | Selected C++17/CUDA implementations: blocked attention, memory-mapped datasets and parallel BPE, with benchmarks and tests. |
 | [V10Inference](https://github.com/andogensi/V10Inference) | Educational ONNX inference engine built with C++ and custom CUDA kernels. |
 | [CppLiveTuner](https://github.com/andogensi/CppLiveTuner) | Cross-platform C++17 single-header library for runtime parameter tuning. |
 | [MiniPy3DR](https://github.com/andogensi/MiniPy3DR) | Lightweight educational software 3D renderer with Python and native C++ backends. |
