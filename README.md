@@ -86,18 +86,29 @@ A selection of smaller libraries, educational projects and utilities with public
 | [TUTAttendanceAlert](https://github.com/andogensi/TUTAttendanceAlert) | Browser extension to help students avoid missing attendance registration. |
 | [CPP-LOGinout](https://github.com/andogensi/CPP-LOGinout) | Lightweight C++17 library for file and console I/O. |
 
-## Technical Toolkit
+## Technical Expertise
 
-<img alt="Programming languages" src="https://skillicons.dev/icons?theme=dark&perline=8&i=cpp,c,cs,python,ts,js" />
+### Languages
 
-<img alt="Development tools and platforms" src="https://skillicons.dev/icons?theme=dark&perline=8&i=linux,windows,cmake,visualstudio,git,qt,pytorch" />
+<img alt="C++, C, C#, Python, TypeScript, JavaScript" src="https://skillicons.dev/icons?theme=dark&perline=8&i=cpp,c,cs,python,ts,js" />
 
-| Domain | Technologies |
-| :--- | :--- |
-| Systems & Native | Modern C++, Win32 API, x86-64 Assembly, CMake |
-| GPU & Graphics | CUDA, cuBLAS, OpenCL, NVML, DirectX, ImGui |
-| AI & Applications | Python, ONNX, PyTorch, Qt, WPF |
-| Software Internals | Debugging, profiling, binary analysis, IDA, Ghidra |
+`x86-64 Assembly`
+
+### Systems & Native Engineering
+
+`Win32 API` · `WPF` · `Qt` · `CMake` · `MSVC` · `OpenMP`
+
+### GPU Computing & Graphics
+
+`CUDA` · `cuBLAS` · `OpenCL` · `NVML` · `DirectX 11/12` · `ImGui`
+
+### Machine Learning & AI
+
+`PyTorch` · `ONNX` · `Transformer Architecture`
+
+### Software Internals & Analysis
+
+`IDA` · `Ghidra` · `Binary Analysis` · `Debugging` · `Performance Profiling`
 
 ## 日本語
 
